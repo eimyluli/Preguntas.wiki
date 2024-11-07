@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Preguntas frecuentes</title>
     <link rel="stylesheet" href="estilos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,3 +34,29 @@
 <p>Para obterner informacion mas detalla, lea nuestra <a href="Politica">politica de devoluciones</a></p>
 </body>
 </html>
+
+body{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    margin: 0 10%;
+}
+.negrita {
+    font-weight: bold;
+}
+.Titulo{
+    font-weight: bold;
+    text-align: center;
+}
+.subtitulo{
+    text-align: center;
+}
+.linea{
+    margin: 0 5%;
+  border-color: gray;
+}
+
+
+a{
+color: #4E80EE;
+}
